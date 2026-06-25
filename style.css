@@ -1,0 +1,136 @@
+@font-face {
+    font-family: Oswald-Regular;
+    src: url(Oswald-Regular.ttf);
+}
+
+@font-face {
+    font-family: Quattrocentro-Regular;
+    src: url(Quattrocento-Regular.ttf);
+}
+
+@font-face {
+    font-family: Quattrocentro-Bold;
+    src: url(Quattrocento-Bold.ttf);
+}
+
+body {
+    background-color: #161616;
+    color: #ededed;
+    font-family: Quattrocentro-Regular;
+}
+
+#home {
+    padding-top: 20px;
+    background-color: #ebc21d;
+    color: #161616;
+}
+
+h1 {
+    font-family: Oswald-Regular;
+    text-transform: uppercase;
+    font-size: 70px;
+    margin-left: 100px;
+}
+
+.menu {
+    background-color: black;
+    margin: 0 auto;
+    text-align: center;
+    width: 100%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+a {
+    font-family: Quattrocentro-Bold;
+    color: #ededed;
+    font-size: 20px;
+}
+
+a:hover {
+    color: #e90283;
+}
+
+main {
+    margin: 0 auto;
+    max-width: 95%;
+}
+
+h2 {
+    font-family: Oswald-Regular;
+    margin-left: 40px;
+    font-size: 35px;
+}
+
+h3 {
+    font-size: 23px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.main_text {
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+hr {
+    color: #ededed;
+    opacity: 0.3;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+figure {
+    padding-bottom: 20px;
+}
+
+figcaption {
+    opacity: 0.7;
+    padding-top: 10px;
+}
+
+figure:hover figcaption {
+    opacity: 1;
+}
+
+.history-text {
+    vertical-align: top;
+    padding-top: 10px;
+    width: 90%;
+    float: left;
+}
+
+aside {
+    opacity: 0.7;
+}
+
+aside:hover {
+    opacity: 1;
+}
+
+article {
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-bottom: 10px;
+    padding: 40px;
+    padding-top: 15px;
+    border: 1px solid #ededed;
+}
+
+article:hover {
+    background-color: #ededed;
+    color: #161616;
+}
+
+article:hover a {
+    color: #161616;
+}
+
+footer {
+    background-color: black;
+    width: 100%;
+    margin-top: 100px;
+    padding: 60px;
+}
